@@ -7,7 +7,11 @@ export default function Chiuso() {
     <>
       <Meta title={site.name} description="Nessun sito in questo momento." />
       <main className="chiuso">
-        <p>Nessun sito in questo momento</p>
+        <p>
+          Ci dispiace,
+          <br />
+          nessun sito in questo momento
+        </p>
       </main>
     </>
   )
