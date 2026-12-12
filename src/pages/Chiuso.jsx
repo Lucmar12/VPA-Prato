@@ -7,7 +7,6 @@ export default function Chiuso() {
     <>
       <Meta title={site.name} description="Nessun sito in questo momento." />
       <main className="chiuso">
-        <img src="/logo.png" alt="" width="160" height="160" />
         <p>Nessun sito in questo momento</p>
       </main>
     </>
