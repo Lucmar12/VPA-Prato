@@ -71,7 +71,7 @@ export const steps = [
 
 export const faq = [
   { q: 'La prova è davvero gratuita?', a: 'Sì. Le bambine possono fare una prova gratuita, senza impegno, negli impianti dove si tengono i corsi.' },
-  { q: 'Da che età si può iniziare?', a: 'Si parte dal minivolley, per bambine da 6 a 10 anni. Le più grandi proseguono nelle squadre giovanili: per la stagione 2026/27 cerchiamo atlete nate dal 2012 al 2016.' },
+  { q: 'Da che età si può iniziare?', a: 'Si parte dal minivolley, per bambine da 6 a 10 anni, e si prosegue nelle giovanili fino all’Under 15.' },
   { q: 'Cosa serve per la prima volta?', a: '[Da inserire: abbigliamento, certificato, ecc.]' },
   { q: 'Come posso contattarvi?', a: 'Su WhatsApp al +39 392 7678783.' },
 ]

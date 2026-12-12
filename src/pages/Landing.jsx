@@ -67,12 +67,12 @@ export default function Landing() {
               <h2>Nata dalle famiglie</h2>
               <p className="lp-body">
                 Volley Prato Academy è nata dal desiderio di alcune famiglie della provincia di Prato di far giocare a
-                volley le proprie figlie. Da allora è cresciuta: dal minivolley alla prima squadra nel campionato Under
-                12.
+                volley le proprie figlie. Da allora è cresciuta: dal minivolley fino alla prima squadra, oggi
+                nell'Under 15.
               </p>
               <p className="lp-body">
-                Cerchiamo nuove atlete nate tra il 2012 e il 2016 per la stagione 2026/27. Non serve esperienza: si
-                comincia da zero, insieme alle altre.
+                Cerchiamo nuove atlete per la stagione 2026/27, dal minivolley all'Under 15. Non serve esperienza:
+                si comincia da zero, insieme alle altre.
               </p>
             </div>
             <ul className="lp-values">

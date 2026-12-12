@@ -1,5 +1,6 @@
 import { Routes, Route, Navigate } from 'react-router-dom'
 import Layout from './components/Layout.jsx'
+import Chiuso from './pages/Chiuso.jsx'
 import Landing from './pages/Landing.jsx'
 import Home from './pages/Home.jsx'
 import Societa from './pages/Societa.jsx'
@@ -10,11 +11,22 @@ import Sponsor from './pages/Sponsor.jsx'
 import Contatti from './pages/Contatti.jsx'
 import NotFound from './pages/NotFound.jsx'
 
-// Per ora online c'è solo la landing: il sito completo è spento finché
-// non arrivano foto e contenuti. Rimetti true per riaccenderlo tutto.
-const SITO_COMPLETO = false
+// Cosa si vede online:
+//   'chiuso'  -> solo la schermata "Nessun sito in questo momento"
+//   'landing' -> la landing della prova gratuita
+//   'sito'    -> il sito completo, con menu e tutte le pagine
+const MODO = 'chiuso'
 
 export default function App() {
+  if (MODO === 'chiuso') {
+    return (
+      <Routes>
+        <Route path="*" element={<Chiuso />} />
+      </Routes>
+    )
+  }
+
+  const SITO_COMPLETO = MODO === 'sito'
   return (
     <Routes>
       <Route index element={<Landing />} />
